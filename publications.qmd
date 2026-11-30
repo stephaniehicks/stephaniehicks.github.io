@@ -16,7 +16,7 @@ The following are a selected set of publications. To see a list with all of pape
 
 ## Preprints
 
-Lathouwers E, Dixon S, Akatsu GY, Hippen AA, Grieshober L, Jung E, Weber LM$^*$, Drapkin R, **Hicks SC**, Doherty JA, Greene CS. (2026). Benchmarking sample mispairing detection tools in complex cancer datasets](https://doi.org/10.64898/2026.11.23.768692). *bioRxiv*.
+Lathouwers E, Dixon S, Akatsu GY, Hippen AA, Grieshober L, Jung E, Weber LM$^*$, Drapkin R, **Hicks SC**, Doherty JA, Greene CS. (2026). [Benchmarking sample mispairing detection tools in complex cancer datasets](https://doi.org/10.64898/2026.11.23.768692). *bioRxiv*.
 
 Yao J$^*$, Matthias J$^*$, Gui G$^{*,+}$, Padmakumar V$^{*,+}$, Wang A$^{+}$, Luan S$^*$, Chen Y, Younes L, Maynard KR, Martinowich K, **Hicks SC**. (2026). [A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics](https://doi.org/10.64898/2026.11.23.768628). *bioRxiv*.
 
