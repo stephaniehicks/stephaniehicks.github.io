@@ -8,12 +8,12 @@ format:
 
 ## 2027
 
-
 - Bioconductor Conference. 2027 Jun 14-18. Boston, MA. USA.
 - Joint Statistical Meetings. 2027 Aug 8-12. Chicago, IL. USA.
-- STATGEN Conference. 2027 May 14-16. Denver, CO. USA. 
+- STATGEN Conference. 2027 May 14-16. Denver, CO. USA.
 - Genome Science Training Program (GSTP), University of Michigan. 2027 Apr 9. Ann Arbor, MI. USA.
 - Models, Inference & Algorithms (MIA), Broad Institute. 2027 Mar 3. Boston, MA. USA.
+- Frontiers of Statistics in Science and Engineering: 2035 and Beyond. Institute for Mathematical and Statistical Innovation (IMSI). 2027 Feb 17. Chicago, IL. USA.
 
 ## 2026
 
